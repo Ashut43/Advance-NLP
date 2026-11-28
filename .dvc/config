@@ -1,0 +1,8 @@
+[core]
+    remote = my-location
+['remote "myremote"']
+    url = ../9th History English
+['remote "my_location"']
+    url = ../MyData
+['remote "my-location"']
+    url = ../MyData
